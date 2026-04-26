@@ -5,21 +5,21 @@
 class Switchy < Formula
   desc "CLI tool for managing named env-var profiles and applying them to your shell"
   homepage "https://github.com/mynameismaxz/switchy"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.0/switchy_1.0.0_darwin_amd64.tar.gz"
-      sha256 "a59b41478ebc4249ef0bf11ce1bde0b6116f55803bd63edfa5cbcef72bea7af6"
+      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.1/switchy_1.0.1_darwin_amd64.tar.gz"
+      sha256 "6d907803da6782613b0ad202e0a019c13366f2bdf4fee8f1f81f9a07a646763c"
 
       define_method(:install) do
         bin.install "swy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.0/switchy_1.0.0_darwin_arm64.tar.gz"
-      sha256 "6bd5b2b1607264418eb2bdeed42328deae61ebf6ec76232b2abb69e252ffd62a"
+      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.1/switchy_1.0.1_darwin_arm64.tar.gz"
+      sha256 "930e276ebe1f3f5cf4d7b826ec128dd6b6eca3f987ee68269bddebb7a6b1180b"
 
       define_method(:install) do
         bin.install "swy"
@@ -29,15 +29,15 @@ class Switchy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.0/switchy_1.0.0_linux_amd64.tar.gz"
-      sha256 "8665d97fe89627615d73515934b4e020a9881df86213abbe6ccc39246c8e7d1c"
+      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.1/switchy_1.0.1_linux_amd64.tar.gz"
+      sha256 "b1240fa55051bafaf9b33a7c987a42557b27f550382ffdc8d81d9130c074291c"
       define_method(:install) do
         bin.install "swy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.0/switchy_1.0.0_linux_arm64.tar.gz"
-      sha256 "8c896d8e9c814b4b72127a0cacdd99184b3907c9ba951694fbcc63fca01b482d"
+      url "https://github.com/mynameismaxz/switchy/releases/download/v1.0.1/switchy_1.0.1_linux_arm64.tar.gz"
+      sha256 "abac8a2e804f87fc6340a0109bb1aa97656668268ded2e207a070d408541dbe6"
       define_method(:install) do
         bin.install "swy"
       end
